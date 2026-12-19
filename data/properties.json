@@ -1,0 +1,33 @@
+{
+  "owned_or_authorized_listings": [],
+  "third_party_public_references": [
+    {
+      "name": "The Pendrell 1770",
+      "address": "1770 Pendrell Street, Vancouver, BC V6G 0C5, Canada",
+      "source": "https://www.capreit.ca/apartments-for-rent/vancouver-bc/the-pendrell-1770/",
+      "relationship": "Third-party public reference only",
+      "reviewed": "2026-12-19"
+    },
+    {
+      "name": "Strada",
+      "address": "555 College Street, Toronto, ON M6G 0B1, Canada",
+      "source": "https://www.capreit.ca/apartments-for-rent/toronto-on/strada/",
+      "relationship": "Third-party public reference only",
+      "reviewed": "2026-12-19"
+    },
+    {
+      "name": "Cunard Apartments",
+      "address": "5221 Dr Alfred Waddell Street, Halifax, NS B3K 5T8, Canada",
+      "source": "https://www.capreit.ca/apartments-for-rent/halifax-ns/cunard-apartments/",
+      "relationship": "Third-party public reference only",
+      "reviewed": "2026-12-19"
+    },
+    {
+      "name": "The Westmount",
+      "address": "740 Wonderland Road South, London, ON N6K 1L9, Canada",
+      "source": "https://www.capreit.ca/apartments-for-rent/london-on/the-westmount/",
+      "relationship": "Third-party public reference only",
+      "reviewed": "2026-12-19"
+    }
+  ]
+}
