@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore rental homes and apartments across Canada. Search by province, city and home type, and contact our leasing team.">
+<meta name="theme-color" content="#102b3f">
+<title>Canada Home Rentals | Find Your Next Home</title>
+<style>
+:root{--navy:#102b3f;--navy2:#173d55;--teal:#287d78;--gold:#c99a53;--ink:#26343d;--muted:#697780;--line:#e4e9e9;--paper:#fff;--mist:#f4f7f6;--cream:#faf8f3;--shadow:0 18px 48px rgba(17,43,62,.10);--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.55}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}.wrap{width:min(1180px,calc(100% - 44px));margin:auto}.topbar{background:var(--navy);color:#dbe6eb;font-size:12px;letter-spacing:.04em}.topbar .wrap{display:flex;justify-content:space-between;gap:15px;padding:9px 0}.topbar a{color:#fff}.header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(16,43,63,.08)}.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;min-width:230px}.brand-mark{width:42px;height:42px;border-radius:13px;background:var(--navy);display:grid;place-items:center;color:#fff}.brand-mark svg{width:25px}.brand-name{font-weight:800;color:var(--navy);font-size:17px;letter-spacing:-.04em;line-height:1.1}.brand-name small{display:block;color:var(--teal);font-size:9px;letter-spacing:.18em;text-transform:uppercase;margin-top:5px}.navlinks{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:650;color:#344650}.navlinks a:hover{color:var(--teal)}.nav-actions{display:flex;align-items:center;gap:10px}.btn{border:0;border-radius:999px;padding:13px 20px;background:var(--teal);color:#fff;font-weight:700;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:9px;cursor:pointer;transition:.2s}.btn:hover{background:#1d6662;transform:translateY(-1px)}.btn-outline{background:transparent;color:var(--navy);border:1px solid #cbd5d8}.btn-outline:hover{background:var(--mist);color:var(--navy)}.menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:12px;width:43px;height:43px;font-size:22px;color:var(--navy)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(110deg,#0d293d 0%,#17475b 58%,#286f70 100%);color:#fff;min-height:580px;display:flex;align-items:center}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 76% 26%,rgba(230,196,142,.20),transparent 25%),linear-gradient(90deg,rgba(8,28,43,.25),transparent 70%)}.hero-art{position:absolute;right:-3%;bottom:-2px;width:58%;height:94%;opacity:.92}.hero-art svg{width:100%;height:100%}.hero-content{position:relative;z-index:2;width:min(1180px,calc(100% - 44px));margin:auto;padding:85px 0 115px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.19em;text-transform:uppercase;color:#d9bd91;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:27px;height:1px;background:currentColor}.hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(42px,6vw,72px);line-height:1.03;letter-spacing:-.045em;max-width:600px;margin:22px 0 18px}.hero p{max-width:510px;color:#d9e4e8;font-size:17px;margin:0 0 32px}.search-panel{position:relative;z-index:5;margin-top:-52px}.searchbox{background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:18px;display:grid;grid-template-columns:1.5fr 1fr 1fr auto;gap:12px;align-items:end}.field label{display:block;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#6b7b82;margin:0 0 8px 5px}.field input,.field select,.field textarea{width:100%;border:1px solid #e1e7e7;background:#fbfcfb;border-radius:11px;padding:14px 13px;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(40,125,120,.1)}.searchbox .btn{height:48px;white-space:nowrap}.section{padding:88px 0}.section.soft{background:var(--mist)}.section.cream{background:var(--cream)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px}.section-head h2{font:500 clamp(30px,4vw,43px)/1.12 Georgia,serif;letter-spacing:-.035em;color:var(--navy);margin:10px 0 0}.section-head p{color:var(--muted);max-width:460px;margin:0}.kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--teal)}.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}.intro-copy h2{font:500 clamp(34px,4vw,49px)/1.08 Georgia,serif;color:var(--navy);letter-spacing:-.04em;margin:12px 0 20px}.intro-copy p{color:#617078;max-width:640px}.intro-note{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:0 12px 34px rgba(16,43,63,.05)}.note-icon{width:46px;height:46px;border-radius:14px;background:#e9f2ef;color:var(--teal);display:grid;place-items:center;margin-bottom:15px}.note-icon svg{width:23px}.intro-note h3{font:500 24px Georgia,serif;color:var(--navy);margin:0 0 10px}.intro-note p{font-size:14px;color:var(--muted);margin:0}
+.empty-state{background:#fff;border:1px dashed #b9c9c8;border-radius:var(--radius);padding:48px 25px;text-align:center}.empty-icon{width:60px;height:60px;background:#eaf2f0;border-radius:20px;display:grid;place-items:center;margin:0 auto 17px;color:var(--teal)}.empty-icon svg{width:29px}.empty-state h3{font:500 26px Georgia,serif;color:var(--navy);margin:0 0 8px}.empty-state p{max-width:570px;color:var(--muted);font-size:14px;margin:0 auto 20px}.tag{display:inline-flex;padding:7px 11px;border-radius:999px;background:#eef4f2;color:#326b66;font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.category{position:relative;min-height:190px;padding:25px;border-radius:16px;overflow:hidden;background:linear-gradient(140deg,#173d55,#286d70);color:white;display:flex;flex-direction:column;justify-content:end;isolation:isolate}.category:nth-child(2){background:linear-gradient(140deg,#7a654e,#b68e5e)}.category:nth-child(3){background:linear-gradient(140deg,#344e59,#78919a)}.category:nth-child(4){background:linear-gradient(140deg,#355e59,#76a49a)}.category:nth-child(5){background:linear-gradient(140deg,#45536b,#8896a8)}.category:nth-child(6){background:linear-gradient(140deg,#4c5360,#9b8b79)}.category:after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(255,255,255,.18);border-radius:50%;right:-44px;top:-75px;z-index:-1;box-shadow:0 0 0 22px rgba(255,255,255,.04),0 0 0 45px rgba(255,255,255,.03)}.category small{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:#e2d5bd}.category h3{font:500 25px Georgia,serif;margin:7px 0 0}.category a{position:absolute;inset:0;z-index:2}.city-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.city-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;transition:.2s}.city-card:hover{transform:translateY(-3px);box-shadow:0 10px 25px rgba(16,43,63,.08);border-color:#bdd1ce}.city-card .province{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--teal);font-weight:800}.city-card strong{display:block;color:var(--navy);font:500 21px Georgia,serif;margin:7px 0 3px}.city-card span:last-child{font-size:11px;color:#7a888d}.directory{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.province-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:23px}.province-card h3{font:500 22px Georgia,serif;color:var(--navy);margin:0 0 13px}.city-list{display:flex;flex-wrap:wrap;gap:7px}.city-list button{border:1px solid #e3e9e8;border-radius:999px;background:#fafcfb;color:#50616a;padding:7px 10px;font-size:11px;cursor:pointer}.city-list button:hover{border-color:var(--teal);color:var(--teal)}.feature-band{background:var(--navy);color:white;padding:70px 0}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}.feature h3{font:500 22px Georgia,serif;margin:15px 0 8px}.feature p{font-size:13px;color:#c4d2d9;margin:0}.feature-icon{width:43px;height:43px;border-radius:13px;background:rgba(255,255,255,.1);display:grid;place-items:center;color:#e0c18f}.feature-icon svg{width:22px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{border-top:2px solid #c8a36e;padding:20px 10px 0 0}.step .num{font-size:11px;color:var(--teal);font-weight:900;letter-spacing:.15em}.step h3{font:500 21px Georgia,serif;color:var(--navy);margin:10px 0 6px}.step p{font-size:13px;color:var(--muted);margin:0}.faq-list{max-width:850px;margin:auto}.faq{border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;list-style:none;padding:20px 38px 20px 0;color:var(--navy);font-weight:700;font-size:14px;position:relative}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";position:absolute;right:5px;top:13px;font-size:24px;color:var(--teal);font-weight:400}.faq[open] summary:after{content:"−"}.faq p{font-size:13px;color:var(--muted);max-width:750px;margin:0 0 20px}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;align-items:start}.contact-copy h2{font:500 42px/1.08 Georgia,serif;color:var(--navy);margin:12px 0 18px}.contact-copy p{color:var(--muted)}.contact-email{display:inline-block;margin-top:12px;color:var(--teal);font-weight:750;overflow-wrap:anywhere}.contact-form{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 15px 40px rgba(16,43,63,.06)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.form-grid .full{grid-column:1/-1}.field textarea{min-height:110px;resize:vertical}.form-note{font-size:11px;color:#7c898e;margin:12px 0 0}.footer{background:#0b2233;color:#d3dfe4;padding:58px 0 22px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:35px;padding-bottom:38px}.footer .brand-name{color:#fff}.footer p{font-size:12px;color:#aabcc5;max-width:290px}.footer h4{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:#e1c392;margin:3px 0 15px}.footer-links{display:grid;gap:10px;font-size:12px;color:#bdcbd1}.footer-links a:hover{color:#fff}.copyright{border-top:1px solid rgba(255,255,255,.13);padding-top:18px;display:flex;justify-content:space-between;gap:15px;color:#93a8b2;font-size:10px}.legal{display:flex;gap:17px;flex-wrap:wrap}.notice{position:fixed;bottom:20px;left:50%;transform:translate(-50%,150%);background:#102b3f;color:#fff;padding:13px 18px;border-radius:12px;box-shadow:var(--shadow);z-index:100;max-width:calc(100% - 30px);font-size:13px;transition:.3s}.notice.show{transform:translate(-50%,0)}.modal{display:none;position:fixed;inset:0;background:rgba(6,21,31,.65);z-index:90;padding:20px;overflow:auto}.modal.open{display:grid;place-items:center}.modal-card{width:min(620px,100%);background:white;border-radius:18px;padding:27px;position:relative}.modal-close{position:absolute;right:17px;top:14px;border:0;background:#edf2f1;border-radius:50%;width:34px;height:34px;font-size:20px;cursor:pointer}.modal-card h3{font:500 28px Georgia,serif;color:var(--navy);margin:0 35px 8px 0}.modal-card>p{font-size:13px;color:var(--muted);margin:0 0 20px}
+@media(max-width:980px){.navlinks{gap:14px}.navlinks a{font-size:12px}.brand{min-width:auto}.nav-actions .btn{padding:11px 14px}.city-grid{grid-template-columns:repeat(3,1fr)}.directory{grid-template-columns:repeat(2,1fr)}.hero-art{width:65%;opacity:.55}}
+@media(max-width:760px){.wrap{width:min(100% - 30px,600px)}.topbar .wrap{justify-content:center}.topbar .wrap span:first-child{display:none}.nav{min-height:70px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:18px 22px 22px;flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:12px 0;border-bottom:1px solid #edf0ef;font-size:14px}.nav-actions>.btn{display:none}.brand-name{font-size:15px}.hero{min-height:560px}.hero-art{width:105%;height:70%;right:-25%;opacity:.35}.hero-content{width:calc(100% - 30px);padding:75px 0 105px}.hero h1{font-size:48px}.hero p{font-size:15px}.search-panel{margin-top:-65px}.searchbox{grid-template-columns:1fr 1fr;padding:15px;gap:10px}.searchbox .field:first-child{grid-column:1/-1}.searchbox .btn{grid-column:1/-1}.section{padding:65px 0}.section-head{display:block}.section-head p{margin-top:12px}.intro-grid,.contact-grid{grid-template-columns:1fr;gap:25px}.category-grid{grid-template-columns:1fr 1fr}.category{min-height:160px;padding:18px}.category h3{font-size:21px}.city-grid{grid-template-columns:1fr 1fr}.directory{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr;gap:25px}.steps{grid-template-columns:1fr 1fr;row-gap:27px}.footer-grid{grid-template-columns:1fr 1fr;gap:28px}.footer-grid>div:first-child{grid-column:1/-1}.copyright{display:block}.legal{margin-top:12px}.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}}
+@media(max-width:390px){.hero h1{font-size:41px}.category-grid{grid-template-columns:1fr}.city-grid{grid-template-columns:1fr 1fr}.searchbox{grid-template-columns:1fr}.searchbox .field:first-child{grid-column:auto}.steps{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>RENTAL HOMES ACROSS CANADA</span><span>Questions? <a href="mailto:canadacapreit.propertyinvest@gmail.com">Email our team</a></span></div></div>
+<header class="header">
+ <div class="wrap nav">
+  <a class="brand" href="#home" aria-label="Canada Home Rentals home">
+   <span class="brand-mark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 15.5 16 5l12 10.5" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 14v13h16V14M13 27v-8h6v8" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/><path d="M22 7V4h3v5" stroke="#d7b47d" stroke-width="2"/></svg></span>
+   <span class="brand-name">Canada Home Rentals<small>Find your next home</small></span>
+  </a>
+  <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+   <a href="#rentals">Find a Home</a><a href="#locations">Locations</a><a href="#living">Ways to Live</a><a href="#leasing">Leasing</a><a href="#about">About</a><a href="#residents">Residents</a>
+  </nav>
+  <div class="nav-actions"><a class="btn" href="#contact">Contact Leasing <span aria-hidden="true">↗</span></a><button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button></div>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-art" aria-hidden="true">
+  <svg viewBox="0 0 900 650" preserveAspectRatio="xMidYMax meet">
+   <defs><linearGradient id="bld" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e5e2d8"/><stop offset="1" stop-color="#aebfc0"/></linearGradient><linearGradient id="glass"><stop stop-color="#6f9297"/><stop offset="1" stop-color="#254d5e"/></linearGradient></defs>
+   <circle cx="665" cy="175" r="104" fill="#d6b17c" opacity=".23"/>
+   <path d="M0 535 150 470 260 510 395 440 540 495 680 425 900 505V650H0Z" fill="#0c2c40" opacity=".55"/>
+   <g stroke="#dce5df" stroke-opacity=".45" stroke-width="3">
+    <path d="M160 650V265l125-75 125 75v385Z" fill="url(#bld)"/>
+    <path d="M410 650V130h235v520Z" fill="#c9d3ce"/>
+    <path d="M640 650V225l115-62 115 62v425Z" fill="#e2e0d6"/>
+   </g>
+   <g fill="url(#glass)">
+    <path d="M190 290h58v70h-58zm95 0h58v70h-58zm-95 112h58v70h-58zm95 0h58v70h-58zm-95 112h58v70h-58zm95 0h58v70h-58z"/>
+    <path d="M445 165h65v70h-65zm105 0h65v70h-65zm-105 115h65v70h-65zm105 0h65v70h-65zm-105 115h65v70h-65zm105 0h65v70h-65zm-105 115h65v70h-65zm105 0h65v70h-65z"/>
+    <path d="M675 255h55v70h-55zm90 0h55v70h-55zm-90 112h55v70h-55zm90 0h55v70h-55zm-90 112h55v70h-55zm90 0h55v70h-55z"/>
+   </g>
+   <g fill="#d6b17c" opacity=".7"><path d="M140 650h730v10H140z"/><path d="M0 615q80-35 155 0v35H0zm770-8q70-42 130 0v42H770z"/></g>
+  </svg>
+ </div>
+ <div class="hero-content">
+  <div class="eyebrow">A place to call home</div>
+  <h1>Find your next home.</h1>
+  <p>Explore rental living across Canada, from vibrant city apartments to welcoming townhome communities.</p>
+  <a class="btn" href="#rentals">Explore rental homes <span aria-hidden="true">→</span></a>
+ </div>
+</section>
+<div class="search-panel wrap">
+ <form class="searchbox" id="searchForm">
+  <div class="field"><label for="locationSearch">City, province or postal code</label><input id="locationSearch" type="search" placeholder="Where would you like to live?" autocomplete="off"></div>
+  <div class="field"><label for="homeType">Home type</label><select id="homeType"><option value="">All home types</option><option>Apartment</option><option>Townhome</option><option>Detached house</option><option>Condominium</option></select></div>
+  <div class="field"><label for="bedrooms">Bedrooms</label><select id="bedrooms"><option value="">Any bedrooms</option><option>Studio / Bachelor</option><option>1 bedroom</option><option>2 bedrooms</option><option>3+ bedrooms</option></select></div>
+  <button class="btn" type="submit">Search homes <span aria-hidden="true">⌕</span></button>
+ </form>
+</div>
+<section class="section" id="about">
+ <div class="wrap intro-grid">
+  <div class="intro-copy"><div class="kicker">A better way to find home</div><h2>Rental living, with room for life.</h2><p>Finding a home is about more than an address. It is about choosing a neighbourhood, a community and a place that feels right for the way you live. Explore rental options across Canada's cities and communities.</p><p>Our goal is to make it easier to discover homes, understand your options and connect with the people who can help with your next move.</p></div>
+  <aside class="intro-note"><div class="note-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-7h6v7M7 10h.01M17 10h.01"/></svg></div><h3>Homes across Canada</h3><p>Explore a growing range of rental opportunities by province, city and home type. Listing details and availability will be published only after they are verified.</p></aside>
+ </div>
+</section>
+<section class="section soft" id="rentals">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">Explore homes</div><h2>Find a place that feels like yours.</h2></div><p>Browse rental opportunities by location. Verified homes, pricing, floor plans and availability will appear here as they are added.</p></div>
+  <div class="empty-state"><div class="empty-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-7h6v7"/></svg></div><span class="tag">Property inventory setup</span><h3>New rental listings are being prepared.</h3><p>There are no verified rental listings published yet. Please contact our team with your preferred city and home requirements. We will not show sample addresses, invented prices or unconfirmed availability as real rentals.</p><a class="btn" href="#contact">Ask about a rental</a></div>
+ </div>
+</section>
+<section class="section" id="living">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">Explore your options</div><h2>Homes for every stage of life.</h2></div><p>Start with the kind of home and lifestyle you have in mind. Actual listings will be linked to these categories as verified inventory becomes available.</p></div>
+  <div class="category-grid">
+   <div class="category"><small>Practical & comfortable</small><h3>On a Budget</h3><a href="#contact" aria-label="Ask about budget rentals"></a></div>
+   <div class="category"><small>Space to grow</small><h3>Family Living</h3><a href="#contact" aria-label="Ask about family rentals"></a></div>
+   <div class="category"><small>Close to campus</small><h3>Student Living</h3><a href="#contact" aria-label="Ask about student rentals"></a></div>
+   <div class="category"><small>A fresh start</small><h3>New to Canada</h3><a href="#contact" aria-label="Ask about rentals for newcomers"></a></div>
+   <div class="category"><small>Elevated comfort</small><h3>Luxury Living</h3><a href="#contact" aria-label="Ask about luxury rentals"></a></div>
+   <div class="category"><small>Connected communities</small><h3>Urban Living</h3><a href="#contact" aria-label="Ask about urban rentals"></a></div>
+  </div>
+ </div>
+</section>
+<section class="section cream" id="locations">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">Where would you like to live?</div><h2>Explore popular Canadian cities.</h2></div><p>Choose a city to start an enquiry. City selection does not mean a property is currently available there.</p></div>
+  <div class="city-grid" id="popularCities">
+   <a class="city-card" href="#contact" data-city="Vancouver"><span class="province">British Columbia</span><strong>Vancouver</strong><span>Explore the city</span></a>
+   <a class="city-card" href="#contact" data-city="Victoria"><span class="province">British Columbia</span><strong>Victoria</strong><span>Explore the city</span></a>
+   <a class="city-card" href="#contact" data-city="Calgary"><span class="province">Alberta</span><strong>Calgary</strong><span>Explore the city</span></a>
+   <a class="city-card" href="#contact" data-city="Edmonton"><span class="province">Alberta</span><strong>Edmonton</strong><span>Explore the city</span></a>
+   <a class="city-card" href="#contact" data-city="Toronto"><span class="province">Ontario</span><strong>Toronto</strong><span>Explore the city</span></a>
+   <a class="city-card" href="#contact" data-city="Ottawa"><span class="province">Ontario</span><strong>Ottawa</strong><span>Explore the city</span></a>
+   <a class="city-card" href="#contact" data-city="Montreal"><span class="province">Quebec</span><strong>Montreal</strong><span>Explore the city</span></a>
+   <a class="city-card" href="#contact" data-city="Quebec City"><span class="province">Quebec</span><strong>Quebec City</strong><span>Explore the city</span></a>
+   <a class="city-card" href="#contact" data-city="Halifax"><span class="province">Nova Scotia</span><strong>Halifax</strong><span>Explore the city</span></a>
+   <a class="city-card" href="#contact" data-city="Charlottetown"><span class="province">Prince Edward Island</span><strong>Charlottetown</strong><span>Explore the city</span></a>
+  </div>
+ </div>
+</section>
+<section class="section" id="directory">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">Browse by province</div><h2>Discover communities across Canada.</h2></div><p>Use the location directory to tell us where you are looking. We will confirm whether suitable homes are available before discussing a viewing or application.</p></div>
+  <div class="directory">
+   <div class="province-card"><h3>British Columbia</h3><div class="city-list"><button>Vancouver</button><button>Victoria</button><button>Burnaby</button><button>Surrey</button><button>Richmond</button><button>Kelowna</button><button>Coquitlam</button><button>Langley</button><button>New Westminster</button><button>North Vancouver</button></div></div>
+   <div class="province-card"><h3>Alberta</h3><div class="city-list"><button>Calgary</button><button>Edmonton</button><button>Red Deer</button><button>Lethbridge</button><button>Fort McMurray</button></div></div>
+   <div class="province-card"><h3>Saskatchewan</h3><div class="city-list"><button>Regina</button><button>Saskatoon</button></div></div>
+   <div class="province-card"><h3>Manitoba</h3><div class="city-list"><button>Winnipeg</button><button>Brandon</button></div></div>
+   <div class="province-card"><h3>Ontario</h3><div class="city-list"><button>Toronto</button><button>Ottawa</button><button>Mississauga</button><button>Brampton</button><button>Hamilton</button><button>London</button><button>Kitchener</button><button>Waterloo</button><button>Oakville</button><button>Burlington</button><button>Oshawa</button><button>Whitby</button><button>Pickering</button><button>Scarborough</button><button>North York</button><button>Etobicoke</button><button>Newmarket</button></div></div>
+   <div class="province-card"><h3>Quebec</h3><div class="city-list"><button>Montreal</button><button>Quebec City</button><button>Laval</button><button>Longueuil</button><button>Brossard</button><button>Boisbriand</button><button>Dorval</button><button>Pointe-Claire</button></div></div>
+   <div class="province-card"><h3>New Brunswick</h3><div class="city-list"><button>Moncton</button><button>Fredericton</button><button>Saint John</button></div></div>
+   <div class="province-card"><h3>Nova Scotia</h3><div class="city-list"><button>Halifax</button><button>Bedford</button><button>Dartmouth</button><button>Sydney</button></div></div>
+   <div class="province-card"><h3>Prince Edward Island</h3><div class="city-list"><button>Charlottetown</button><button>Summerside</button><button>Cornwall</button></div></div>
+   <div class="province-card"><h3>Newfoundland & Labrador</h3><div class="city-list"><button>St. John's</button><button>Mount Pearl</button><button>Corner Brook</button></div></div>
+   <div class="province-card"><h3>Territories</h3><div class="city-list"><button>Whitehorse</button><button>Yellowknife</button><button>Iqaluit</button></div></div>
+  </div>
+ </div>
+</section>
+<section class="feature-band">
+ <div class="wrap feature-grid">
+  <div class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3 4 6v5c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></div><h3>Clear information</h3><p>We aim to make property details, rental terms and next steps clear before you apply.</p></div>
+  <div class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="3.5"/><path d="M4 21c.5-4.1 3.4-6.5 8-6.5s7.5 2.4 8 6.5"/></svg></div><h3>People to help</h3><p>Send your questions to our team and receive guidance on the rental enquiry process.</p></div>
+  <div class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 11 12 3l9 8v10H3z"/><path d="M9 21v-7h6v7"/></svg></div><h3>Find your fit</h3><p>Compare locations and home types to decide what works for your household.</p></div>
+ </div>
+</section>
+<section class="section" id="leasing">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">Your next move</div><h2>A straightforward leasing journey.</h2></div><p>These are the intended steps. A viewing or application is not confirmed until our team responds and verifies the property and process.</p></div>
+  <div class="steps">
+   <div class="step"><span class="num">01 / DISCOVER</span><h3>Explore homes</h3><p>Tell us your preferred city, home type and space requirements.</p></div>
+   <div class="step"><span class="num">02 / CONNECT</span><h3>Ask a question</h3><p>Our team can confirm property details and whether a home is available.</p></div>
+   <div class="step"><span class="num">03 / VIEW</span><h3>Arrange a tour</h3><p>Request a viewing time. The appointment is subject to confirmation.</p></div>
+   <div class="step"><span class="num">04 / APPLY</span><h3>Submit an application</h3><p>Request the application instructions for the verified property.</p></div>
+  </div>
+ </div>
+</section>
+<section class="section soft" id="residents">
+ <div class="wrap intro-grid">
+  <div class="intro-copy"><div class="kicker">Resident resources</div><h2>Support for the place you call home.</h2><p>Resident services are being prepared. Once the secure resident system is configured, this area can provide access to building notices, maintenance requests, amenity bookings and account support.</p><p>For now, residents can contact the team by email. Do not send passwords, banking details or sensitive identity documents through ordinary email.</p><a class="btn" href="mailto:canadacapreit.propertyinvest@gmail.com?subject=Resident%20support%20enquiry">Email resident support</a></div>
+  <aside class="intro-note"><div class="note-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>Resident portal</h3><p>A secure portal is not connected yet. Portal sign-in and private resident records will only be enabled after a proper backend and authentication system are in place.</p><span class="tag" style="margin-top:15px">Portal setup pending</span></aside>
+ </div>
+</section>
+<section class="section cream" id="faq">
+ <div class="wrap"><div class="section-head" style="justify-content:center;text-align:center"><div><div class="kicker">Helpful information</div><h2>Frequently asked questions.</h2></div></div>
+  <div class="faq-list">
+   <details class="faq"><summary>Are the properties shown on this website currently available?</summary><p>No property inventory has been verified or published yet. This website does not display invented rental listings, prices or availability. Please enquire with the team for confirmed information.</p></details>
+   <details class="faq"><summary>Can I search for a rental in any Canadian province?</summary><p>You can select locations across Canada and send an enquiry. Coverage and available properties must be confirmed individually.</p></details>
+   <details class="faq"><summary>Can I book a viewing online?</summary><p>You can submit a viewing request through the enquiry form. It is a request only; the appointment is confirmed after the team replies.</p></details>
+   <details class="faq"><summary>How do I apply for a rental?</summary><p>First contact the team about a verified property. Application instructions and any required documents should be provided through an approved, secure process.</p></details>
+   <details class="faq"><summary>Can I pay a deposit through this website?</summary><p>No online payment facility is configured. Do not send money based only on this website. Any payment process must be verified and formally configured before use.</p></details>
+  </div>
+ </div>
+</section>
+<section class="section" id="contact">
+ <div class="wrap contact-grid">
+  <div class="contact-copy"><div class="kicker">Get in touch</div><h2>Let's find a place to start.</h2><p>Tell us where you want to live and what kind of home you are looking for. Our team can respond with next steps and confirm whether suitable rental options are available.</p><p><strong>Official email</strong><br><a class="contact-email" href="mailto:canadacapreit.propertyinvest@gmail.com">canadacapreit.propertyinvest@gmail.com</a></p><p style="font-size:12px">Telephone: Not provided</p></div>
+  <form class="contact-form" id="enquiryForm">
+   <div class="form-grid">
+    <div class="field"><label for="fullName">Full name *</label><input id="fullName" name="fullName" required autocomplete="name" placeholder="Your name"></div>
+    <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+    <div class="field"><label for="enquiryType">I would like to *</label><select id="enquiryType" name="enquiryType" required><option value="">Choose an enquiry</option><option>Ask about a rental</option><option>Request a property viewing</option><option>Request rental application instructions</option><option>Resident support</option><option>General question</option></select></div>
+    <div class="field"><label for="preferredCity">Preferred city</label><input id="preferredCity" name="preferredCity" placeholder="e.g. Toronto, Ontario"></div>
+    <div class="field full"><label for="message">How can we help? *</label><textarea id="message" name="message" required placeholder="Share your preferred home type, move-in timeframe and any questions. Do not include sensitive personal or banking information."></textarea></div>
+    <div class="full"><button class="btn" type="submit">Prepare email enquiry <span aria-hidden="true">→</span></button><p class="form-note">This opens your email application with the enquiry details addressed to our official email. It does not submit to a database or confirm a booking.</p></div>
+   </div>
+  </form>
+ </div>
+</section>
+</main>
+<footer class="footer">
+ <div class="wrap">
+  <div class="footer-grid">
+   <div><a class="brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M4 15.5 16 5l12 10.5M8 14v13h16V14M13 27v-8h6v8" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="brand-name">Canada Home Rentals<small>Find your next home</small></span></a><p>Rental home discovery across Canada. Property details and availability are confirmed directly with our team.</p></div>
+   <div><h4>Explore</h4><div class="footer-links"><a href="#rentals">Find a Home</a><a href="#living">Ways to Live</a><a href="#locations">Popular Cities</a><a href="#directory">Province Directory</a></div></div>
+   <div><h4>Information</h4><div class="footer-links"><a href="#leasing">Leasing Process</a><a href="#faq">FAQs</a><a href="#about">About Us</a><a href="#residents">Resident Resources</a></div></div>
+   <div><h4>Connect</h4><div class="footer-links"><a href="mailto:canadacapreit.propertyinvest@gmail.com">Email Us</a><a href="#contact">Contact Form</a><span>Telephone: Not provided</span></div></div>
+  </div>
+  <div class="copyright"><span>© <span id="year"></span> Canada Home Rentals. All rights reserved.</span><div class="legal"><a href="#privacy" id="privacyLink">Privacy information</a><a href="#terms" id="termsLink">Website terms</a><a href="#accessibility">Accessibility</a></div></div>
+  <p style="font-size:10px;color:#8299a4;max-width:none;margin-top:15px">Independent rental website. Not affiliated with or endorsed by Canadian Apartment Properties REIT (CAPREIT). All rental listings, management relationships and availability must be independently verified before publication.</p>
+ </div>
+</footer>
+<div class="notice" id="notice" role="status" aria-live="polite"></div>
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-card"><button class="modal-close" id="modalClose" aria-label="Close">×</button><h3 id="modalTitle">Website information</h3><p id="modalText"></p></div></div>
+<script>
+const BUSINESS_EMAIL="canadacapreit.propertyinvest@gmail.com";
+const notice=document.getElementById('notice');
+let noticeTimer;
+function showNotice(message){notice.textContent=message;notice.classList.add('show');clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>notice.classList.remove('show'),4200)}
+const menuBtn=document.getElementById('menuBtn'),navlinks=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'×':'☰'});
+navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();const loc=document.getElementById('locationSearch').value.trim();const type=document.getElementById('homeType').value;const beds=document.getElementById('bedrooms').value;document.getElementById('preferredCity').value=loc;document.getElementById('enquiryType').value='Ask about a rental';document.getElementById('message').value=[loc?'Preferred location: '+loc:'',type?'Home type: '+type:'',beds?'Bedrooms: '+beds:''].filter(Boolean).join('\n');document.getElementById('contact').scrollIntoView({behavior:'smooth'});showNotice('No verified listings are published yet. You can send this search as an enquiry.')});
+function chooseCity(city){document.getElementById('preferredCity').value=city;document.getElementById('enquiryType').value='Ask about a rental';document.getElementById('message').value='I am interested in rental options in '+city+'. Please let me know whether any suitable properties are available.';document.getElementById('contact').scrollIntoView({behavior:'smooth'});showNotice('Location added to your enquiry. Availability must be confirmed.')}
+document.querySelectorAll('[data-city]').forEach(el=>el.addEventListener('click',()=>chooseCity(el.dataset.city)));
+document.querySelectorAll('.city-list button').forEach(btn=>btn.addEventListener('click',()=>chooseCity(btn.textContent+', '+btn.closest('.province-card').querySelector('h3').textContent)));
+document.getElementById('enquiryForm').addEventListener('submit',e=>{e.preventDefault();const data=new FormData(e.currentTarget);const subject=encodeURIComponent(data.get('enquiryType')+' - Canada Home Rentals');const body=encodeURIComponent('Name: '+data.get('fullName')+'\nEmail: '+data.get('email')+'\nEnquiry: '+data.get('enquiryType')+'\nPreferred city: '+(data.get('preferredCity')||'Not specified')+'\n\nMessage:\n'+data.get('message')+'\n\nPlease reply to the sender at the email address above.');window.location.href='mailto:'+BUSINESS_EMAIL+'?subject='+subject+'&body='+body;showNotice('Your email application should open with the enquiry prepared. Please send it from there.')});
+const modal=document.getElementById('infoModal');function showInfo(title,text){document.getElementById('modalTitle').textContent=title;document.getElementById('modalText').textContent=text;modal.classList.add('open')}document.getElementById('modalClose').addEventListener('click',()=>modal.classList.remove('open'));modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+document.getElementById('privacyLink').addEventListener('click',e=>{e.preventDefault();showInfo('Privacy information','This starter website does not store enquiry data on a server. When you submit the enquiry form, your device opens your email application and you choose whether to send the message. Do not submit sensitive identity, financial or banking information. A complete privacy policy must be prepared before collecting personal information through a connected backend.')});
+document.getElementById('termsLink').addEventListener('click',e=>{e.preventDefault();showInfo('Website terms','This website is an informational rental enquiry prototype. A search or enquiry is not a rental offer, application approval, viewing confirmation or reservation. Property details, ownership or management authority, prices, deposits and availability must be confirmed in writing before a transaction. Full business terms should be reviewed and added before launch.')});
+</script>
+</body>
+</html>
